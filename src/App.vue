@@ -51,7 +51,7 @@
               <span class="text-[11px] font-bold opacity-40 uppercase tracking-widest">{{ store.files.length }} Items</span>
             </div>
 
-            <div class="space-y-4 max-h-[70vh] overflow-y-auto pr-4 custom-scrollbar">
+            <div class="space-y-4 max-h-screen overflow-y-auto pr-4 custom-scrollbar">
               <FileList 
                 :files="store.files"
                 @remove="store.removeFile"
