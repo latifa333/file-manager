@@ -22,9 +22,6 @@
           {{ file.name.split('.')[0] }}
         </h3>
         
-        <p class="text-white/70 text-xs leading-relaxed line-clamp-2 mb-4 font-medium">
-          Ready for processing. This file is being handled by the Travel Lab system for your next adventure.
-        </p>
 
         <div v-if="file.status === 'uploading'" class="mb-4">
           <div class="h-[2px] w-full bg-white/20 rounded-full overflow-hidden">
