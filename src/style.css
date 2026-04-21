@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #111111;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #11111120;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #11111140;
+}
+
+button{
+  cursor: pointer;
+}
+
+
+h2 {
+  font-family: 'Oswald', sans-serif;
+}
